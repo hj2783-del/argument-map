@@ -30,4 +30,4 @@ Find the weakest premise: the one that brings down the most conclusions when it 
 
 ## Credits
 
-Built by Hoseok Jeon. AI helped write the first version of the code and this README.
+Built by Hoseok Jeon. 
